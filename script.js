@@ -18,7 +18,7 @@ const LINKS = [
   {
     id: 'unipa-mobile',
     title: '松大UNIPA（モバイル）',
-    url: 'https://unipa.matsuyama-u.ac.jp/uprx/MobileShibbolethAuthServle',
+    url: 'https://unipa.matsuyama-u.ac.jp/uprx/MobileShibbolethAuthServlet',
     desc: '履修登録・成績照会・時間割確認（スマートフォン用）',
     account: { label: '松大アカウント', className: 'badge-matsudai' },
     tags: ['履修']
